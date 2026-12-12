@@ -1,1 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where AI actually works in enterprise architecture | Simone Migliore</title>
+<meta name="description" content="AI is excellent at demos and unreliable on unstructured data. Simone Migliore on where AI genuinely helps in enterprise architecture work, and why data ownership comes first.">
+<link rel="canonical" href="https://simonemigliore.github.io/articoli/ai-in-enterprise-architecture.html">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Where AI actually works in enterprise architecture",
+  "author": { "@type": "Person", "name": "Simone Migliore", "url": "https://simonemigliore.github.io/" },
+  "datePublished": "2026-12",
+  "inLanguage": "en",
+  "mainEntityOfPage": "https://simonemigliore.github.io/articoli/ai-in-enterprise-architecture.html",
+  "about": ["Enterprise Architecture", "Artificial Intelligence", "Data quality"]
+}
+</script>
+<style>
+  body { font-family: Inter, Arial, sans-serif; max-width: 680px; margin: 48px auto; padding: 0 20px; color: #1c1c1c; line-height: 1.7; }
+  nav { margin-bottom: 32px; }
+  nav a { margin-right: 16px; }
+  h1 { margin-bottom: 4px; line-height: 1.25; }
+  .byline { color: #555; margin-top: 0; font-size: 0.92rem; }
+  h2 { margin-top: 32px; font-size: 1.15rem; }
+  a { color: #0a58ca; }
+  .note { color: #555; font-size: 0.9rem; border-top: 1px solid #ddd; margin-top: 40px; padding-top: 16px; }
+</style>
+</head>
+<body>
+<nav>
+  <a href="../index.html">Home</a>
+  <a href="../about.html">About</a>
+  <a href="../articoli.html">Articles</a>
+</nav>
+<main>
+  <article>
+    <h1>Where AI actually works in enterprise architecture</h1>
+    <p class="byline">By Simone Migliore | December 2026</p>
 
+    <p>Today anyone can build an app, a presentation or a funny image from a single prompt, in about a minute. It's impressive, and I enjoy it too. But architecture work is not a demo, and the gap between the two is where most disappointment with AI comes from.</p>
+
+    <h2>A demo only has to look right</h2>
+    <p>In a demo, nobody checks the output. It only needs to look plausible. In architecture, the output feeds decisions: which application to retire, who owns a process, which systems are affected by a change. A plausible answer is not enough. It has to be correct, and someone has to be able to show why.</p>
+
+    <h2>The model fills the gaps it doesn't know about</h2>
+    <p>Language models are very good at producing fluent text. That is also the risk. When a source is missing, the model fills the gap. When sources are wrong or contradict each other, it picks one and states it with confidence.</p>
+    <p>Think of a typical architecture repository after a few years: two records for the same application, a process owner who left the company, a description nobody has updated since the last reorganization. A person who knows the context reads these signals with suspicion. A model has no such instinct. It produces a clean, well-structured answer built on weak ground, and the clean structure makes the error harder to see.</p>
+    <p>Research on retrieval-augmented systems says the same thing in technical terms: outdated documents can interfere with relevance, and models can give confident but incorrect answers when the material is unreliable (<a href="https://arxiv.org/pdf/2510.00552">Data Quality Challenges in Retrieval-Augmented Generation, ICIS 2025</a>).</p>
+
+    <h2>What the numbers say, and what they don't</h2>
+    <p>Gartner predicts that through 2026 organizations will abandon 60% of AI projects that are not supported by AI-ready data. In its third quarter 2024 survey of 248 data management leaders, 63% said they either lack the right data management practices for AI or are not sure they have them (<a href="https://www.gartner.com/en/newsroom/press-releases/2025-02-26-lack-of-ai-ready-data-puts-ai-projects-at-risk">Gartner press release</a>). That is a forecast, not a measurement, but it matches what I see in practice.</p>
+    <p>I deliberately don't quote the popular "95% of AI pilots fail" figure. It rests on a small sample of interviews and surveys, and its own authors describe it as directional. A number that strong deserves a stronger base.</p>
+
+    <h2>Where AI genuinely helps</h2>
+    <p>The cases that work share three traits: a defined scope, known inputs and an output someone can check quickly. For example:</p>
+    <ul>
+      <li>Finding duplicates and inconsistencies in an existing repository, for a person to review.</li>
+      <li>Drafting descriptions from information that is already structured and approved.</li>
+      <li>Answering questions over a governed model, with a reference to the source element for every answer.</li>
+      <li>Producing code or reports against a documented schema, where the result can be tested.</li>
+      <li>Summarizing and classifying documents against a structure that already exists.</li>
+    </ul>
+
+    <h2>Where it goes wrong</h2>
+    <ul>
+      <li>Designing a target architecture from a pile of unstructured documents.</li>
+      <li>Filling a repository automatically from sources nobody has verified.</li>
+      <li>Any use where no one owns the data and no one checks the result.</li>
+    </ul>
+
+    <h2>Three questions before you start</h2>
+    <ol>
+      <li><strong>Who owns this data?</strong> If there's no name, there's no accountability for quality.</li>
+      <li><strong>Can every answer be traced to a source?</strong> If not, nobody can tell a good answer from a convincing one.</li>
+      <li><strong>Can a person verify the result in minutes?</strong> If checking takes longer than doing the work, the gain is an illusion.</li>
+    </ol>
+    <p>If the answer to any of them is no, fix the data and the ownership first. AI can help with that too, as long as a person reviews what it proposes.</p>
+
+    <h2>Not a case against AI</h2>
+    <p>I work on AI in delivery every day, so this isn't skepticism for its own sake. AI is a strong support for analysis and for work with a clear perimeter, where information is defined and reliable. Without that foundation, speed just produces mistakes faster. With it, AI is genuinely useful.</p>
+
+    <p class="note">Views expressed here are my own and do not represent my employer.</p>
+  </article>
+</main>
+</body>
+</html>
